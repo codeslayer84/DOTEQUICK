@@ -480,6 +480,25 @@
       break-after: avoid;
     }
 
+    /* keep headings with the text below them. The PDF is made with an old
+       Chromium that ignores "break-after: avoid" but respects
+       "break-inside: avoid", so let each heading reserve room for three
+       lines and pull the text back up over it. */
+    h2,
+    h3,
+    h4 {
+      break-inside: avoid;
+    }
+
+    h2::after,
+    h3::after,
+    h4::after {
+      content: "";
+      display: block;
+      height: 60pt;
+      margin-bottom: -60pt;
+    }
+
     h2#forfattere {
       margin-top: 14mm;
       font-size: 8.5pt;
@@ -489,8 +508,8 @@
     ul,
     ol {
       margin-bottom: 8pt;
-      orphans: 3;
-      widows: 3;
+      orphans: 2;
+      widows: 2;
     }
 
     /* screenshots: keep whole, cap height so they don't fill a page */
