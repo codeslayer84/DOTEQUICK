@@ -30,8 +30,8 @@ header-includes: |
   <meta name="dc.date" content="2026-12-30" />
   <meta name="citation_publication_date" content="2026-12-30" />
   <meta property="article:published_time" content="2026-12-30" />
-  <meta name="dc.modified" content="2026-12-30T10:53:22+00:00" />
-  <meta property="article:modified_time" content="2026-12-30T10:53:22+00:00" />
+  <meta name="dc.modified" content="2026-12-30T11:29:08+00:00" />
+  <meta property="article:modified_time" content="2026-12-30T11:29:08+00:00" />
   <meta name="dc.language" content="da-DK" />
   <meta name="citation_language" content="da-DK" />
   <meta name="dc.relation.ispartof" content="Manubot" />
@@ -47,9 +47,9 @@ header-includes: |
   <meta name="citation_fulltext_html_url" content="https://codeslayer84.github.io/DOTEQUICK/" />
   <meta name="citation_pdf_url" content="https://codeslayer84.github.io/DOTEQUICK/manuscript.pdf" />
   <link rel="alternate" type="application/pdf" href="https://codeslayer84.github.io/DOTEQUICK/manuscript.pdf" />
-  <link rel="alternate" type="text/html" href="https://codeslayer84.github.io/DOTEQUICK/v/d3c823c4750ea3cacd29a0bb551454db6ed6e65b/" />
-  <meta name="manubot_html_url_versioned" content="https://codeslayer84.github.io/DOTEQUICK/v/d3c823c4750ea3cacd29a0bb551454db6ed6e65b/" />
-  <meta name="manubot_pdf_url_versioned" content="https://codeslayer84.github.io/DOTEQUICK/v/d3c823c4750ea3cacd29a0bb551454db6ed6e65b/manuscript.pdf" />
+  <link rel="alternate" type="text/html" href="https://codeslayer84.github.io/DOTEQUICK/v/01a0acc9e4aa268b25740d8f0f63f0b2fcdf8bb8/" />
+  <meta name="manubot_html_url_versioned" content="https://codeslayer84.github.io/DOTEQUICK/v/01a0acc9e4aa268b25740d8f0f63f0b2fcdf8bb8/" />
+  <meta name="manubot_pdf_url_versioned" content="https://codeslayer84.github.io/DOTEQUICK/v/01a0acc9e4aa268b25740d8f0f63f0b2fcdf8bb8/manuscript.pdf" />
   <meta property="og:type" content="article" />
   <meta property="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="192x192" href="https://manubot.org/favicon-192x192.png" />
@@ -67,7 +67,7 @@ manubot-clear-requests-cache: false
 
 
 
-**Version 1.5** · [Hvad er nyt?](#versionshistorik) · [Følg nye versioner (RSS)](https://github.com/codeslayer84/DOTEQUICK/releases.atom)
+**Version 1.6** · [Hvad er nyt?](#versionshistorik) · [Følg nye versioner (RSS)](https://github.com/codeslayer84/DOTEQUICK/releases.atom)
 
 
 _Citér guiden: <https://doi.org/10.5281/zenodo.23417099>_
@@ -77,9 +77,9 @@ _Hent guiden som PDF: [Quickguide til DOTE 2.0.pdf](https://codeslayer84.github.
 
 <small><em>
 Denne version
-([permalink](https://codeslayer84.github.io/DOTEQUICK/v/d3c823c4750ea3cacd29a0bb551454db6ed6e65b/))
+([permalink](https://codeslayer84.github.io/DOTEQUICK/v/01a0acc9e4aa268b25740d8f0f63f0b2fcdf8bb8/))
 er automatisk genereret
-fra [codeslayer84/DOTEQUICK@d3c823c](https://github.com/codeslayer84/DOTEQUICK/tree/d3c823c4750ea3cacd29a0bb551454db6ed6e65b)
+fra [codeslayer84/DOTEQUICK@01a0acc](https://github.com/codeslayer84/DOTEQUICK/tree/01a0acc9e4aa268b25740d8f0f63f0b2fcdf8bb8)
 den 2026-12-30.
 </em></small>
 
@@ -279,9 +279,13 @@ Ingen af delene er det samme som at gemme. Til venstre for ”Checkpoints” kan
 
 Alle funktioner som relaterer sig til import af andre filer eller projekter foregår ved ”Import”. Skal du eksportere dit projekt eller din transskription så klikker du på ”Export”. Begge dele har deres eget afsnit: [Importer](#importer) og [Eksporter](#eksporter).
 
+::: {.page_break_inside_avoid}
+
 ### 7. Project info
 
 ![Project info.](images/project-info.png){#fig:project-info width="30%"}
+
+:::
 
 Her finder du de mest basale informationer om dit projekt. Til en start står der ikke meget. Men i takt med at du arbejder på dit projekt, så fylder DOTE automatisk informationerne ud. Du kan se hvilke mediefiler som er tilknyttet projektet, statistik om din transskription (antal linjer og hvem der taler), antallet af clips og annotationer, antal af sync-codes og video-cues og dine checkpoints og autobackups. Med project info kan du hurtigt få et overblik over dit projekt.
 
@@ -319,7 +323,7 @@ Derfor har jeg kun fokus på genveje på dit keyboard:
 
 Lær de fire første, så er du kørende. Billede for billede er godt, når du skal finde det præcise sted hvor en hånd flytter sig eller et blik skifter. Og ja, på Mac er det ⌘+N og ikke ⌘+SPACE. Den sidste åbner Spotlight.
 
-Du er nødt til at bruge mus eller touchpad til at styre hastigheden – det er i højre side – vælg din ønskede hastighed under ”Speed”. Du kan gå helt ned til 0.25x og op til 4x. Lyden bliver lidt mærkelig, når det går langsomt, men det kan stadig hjælpe dig med at høre, hvem der siger noget først.
+Hastigheden styrer du i højre side – vælg din ønskede hastighed under ”Speed”. Du kan også åbne menuen med CTRL+0 \[⌘+0\]. Du kan gå helt ned til 0.25x og op til 4x. Lyden bliver lidt mærkelig, når det går langsomt, men det kan stadig hjælpe dig med at høre, hvem der siger noget først.
 
 #### Capture – tag et screenshot fra videoen
 
@@ -419,9 +423,13 @@ Så skulle du gerne se din video, og waveformen bliver tegnet fra venstre mod h�
 
 Har du flere optagelser af den samme situation, fx to kameraer og en mikrofon, så skal de være klippet til, så de starter og slutter samtidig. Det gør du i et videoredigeringsprogram, før du importerer dem. Ellers passer dine sync-codes kun til den ene af dem.
 
+::: {.page_break_inside_avoid}
+
 ### Start ny transskription {#start-transskription}
 
 #### Vælg Jefferson som standard
+
+:::
 
 Jefferson, hva for noget! Gail Jefferson udviklede de tegn, som samtaleanalytikere bruger til at vise, *hvordan* noget bliver sagt og ikke kun hvad der bliver sagt: pauser, overlap, tryk, tempo og styrke. Du kan bruge DOTE uden nogen form for transskriptionskonvention – så skriver du bare løs. Men hvis du vil udnytte DOTEs fulde potentiale, så skal du i gang med Jefferson (eller Mondada). Vi fokuserer udelukkende på Jefferson her, hvis du vil prøve Mondadas konventioner så se vores tutorial om det online.
 
@@ -513,15 +521,15 @@ En almindelig sync-code har kun et startpunkt. En ranged sync-code har både sta
 
 1.  Hold SHIFT nede og træk hen over waveformen, så du har markeret det stykke linjen dækker.
 2.  Klik på linjen i transskriptionen.
-3.  Tryk CTRL+SHIFT+M \[⌘+⇧+M\].
+3.  Tryk CTRL+ALT+M \[⌘+⌥+M\].
 
 Den er god til en bestemt gestus eller en lang pause, hvor det betyder noget, hvornår den slutter. Ellers klarer du dig fint med de almindelige.
 
 ### Flyt og slet
 
-- **Flyt i tid:** træk i den lilla trekant på waveformen. Skal den kun flyttes en lille smule, så vælg den og tryk CTRL+H \[⌘+H\] for at gå tilbage eller CTRL+L \[⌘+L\] for at gå frem.
+- **Flyt i tid:** træk i den lilla trekant på waveformen. Skal den kun flyttes en lille smule, så vælg den og tryk CTRL+H \[⌘+H\] for at gå tilbage eller CTRL+L \[⌘+L\] for at gå frem. På Mac er ⌘+H også genvejen til at minimere vinduet. Forsvinder DOTE, så træk i trekanten i stedet.
 - **Flyt til en anden linje:** træk uret op eller ned.
-- **Slet:** klik på linjen og derefter på den lille skraldespand under ”Sync Codes”.
+- **Slet:** klik på linjen og derefter på den lille skraldespand under ”Sync Codes”. Genvejen er CTRL+SHIFT+M \[⌘+⇧+M\]. I ældre versioner af DOTE tilføjede den en ranged sync-code, så pas på, hvis du har den i fingrene.
 
 En sync-code kan ikke flyttes forbi den næste. Tiden går kun den ene vej.
 
@@ -728,6 +736,12 @@ F10 zoomer ind på hele DOTE og F9 zoomer ud. Vil du kun have større tekst i tr
 Guiden er *permanent beta* – den bliver opdateret, når DOTE bliver opdateret. Her kan du se hvad der er nyt i hver version. Har du en gammel PDF liggende, så tjek om der er kommet en nyere version: den nyeste version finder du altid via [DOI'en](https://doi.org/10.5281/zenodo.23417099) eller på [hjemmesiden](https://codeslayer84.github.io/DOTEQUICK/).
 
 Vil du have besked, når der kommer en ny version? Så kan du følge guiden med [RSS](https://github.com/codeslayer84/DOTEQUICK/releases.atom) – fx i Outlook eller din RSS-læser. Har du en GitHub-konto, så kan du også klikke på *Watch → Custom → Releases* på [guidens GitHub-side](https://github.com/codeslayer84/DOTEQUICK).
+
+### Version 1.6 – 30. december 2026
+
+- Rettet: genvejen til ranged sync-codes er CTRL+ALT+M \[⌘+⌥+M\]. Den genvej der stod i version 1.5, sletter linjens sync-code.
+- Rettet: du kan åbne ”Speed” med CTRL+0 \[⌘+0\].
+- Overskrifter står ikke længere alene nederst på en side i PDF'en.
 
 ### Version 1.5 – 30. december 2026
 
