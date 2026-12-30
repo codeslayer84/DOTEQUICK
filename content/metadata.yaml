@@ -11,13 +11,15 @@ lang: da-DK
 # Guide version shown on the front page. Bump it together with
 # content/80.versionshistorik.md before making a release with the same tag (vX.Y).
 guide_version: "1.4"
-# Danish labels for figures and tables (pandoc-fignos / pandoc-tablenos)
-fignos-caption-name: "Figur"
-fignos-plus-name: "figur"
-fignos-star-name: "Figur"
-tablenos-caption-name: "Tabel"
-tablenos-plus-name: "tabel"
-tablenos-star-name: "Tabel"
+# Danish labels for figures and tables (pandoc-fignos / pandoc-tablenos).
+# They must sit under "pandoc", otherwise Manubot does not pass them on.
+pandoc:
+  fignos-caption-name: "Figur"
+  fignos-plus-name: "figur"
+  fignos-star-name: "Figur"
+  tablenos-caption-name: "Tabel"
+  tablenos-plus-name: "tabel"
+  tablenos-star-name: "Tabel"
 authors:
   - github: codeslayer84
     name: Jacob Gorm Davidsen
